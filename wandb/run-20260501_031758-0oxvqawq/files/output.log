@@ -1,0 +1,57 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+config.json: 100%|████████████████████████████████████████████████████████████████████████████| 681/681 [00:00<00:00, 532kB/s]
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+model.safetensors: 100%|███████████████████████████████████████████████████████████████████| 988M/988M [00:43<00:00, 22.8MB/s]
+Loading weights: 100%|█████████████████████████████████████████████████████████████████████| 290/290 [00:01<00:00, 148.02it/s]
+generation_config.json: 100%|█████████████████████████████████████████████████████████████████| 138/138 [00:00<00:00, 309kB/s]
+tokenizer_config.json: 7.23kB [00:00, 3.16MB/s]
+vocab.json: 2.78MB [00:00, 46.2MB/s]
+merges.txt: 1.67MB [00:00, 52.5MB/s]
+tokenizer.json: 7.03MB [00:00, 83.1MB/s]
+Gradient checkpointing enabled
+README.md: 100%|██████████████████████████████████████████████████████████████████████████████| 410/410 [00:00<00:00, 940kB/s]
+Setting num_proc from 10 back to 1 for the train split to disable multiprocessing as it only contains one shard.
+Generating train split: 100%|██████████████████████████████████████████████████| 1000/1000 [00:00<00:00, 102839.38 examples/s]
+Setting num_proc from 10 back to 1 for the test split to disable multiprocessing as it only contains one shard.
+Generating test split: 100%|█████████████████████████████████████████████████████| 200/200 [00:00<00:00, 118835.64 examples/s]
+Applying chat template (num_proc=10): 100%|███████████████████████████████████████| 1000/1000 [00:06<00:00, 146.18 examples/s]
+Applying chat template (num_proc=10): 100%|██████████████████████████████████████████| 200/200 [00:06<00:00, 29.62 examples/s]
+/Users/ianchen/Downloads/CS224r Default Project/default_proj/.venv/lib/python3.13/site-packages/torch/utils/data/dataloader.py:1118: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+Traceback (most recent call last):
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/sft_trainer/sft.py", line 224, in <module>
+    main()
+    ~~~~^^
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/sft_trainer/sft.py", line 208, in main
+    train(
+    ~~~~~^
+        model,
+        ^^^^^^
+    ...<10 lines>...
+        args.gradient_clipping
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/sft_trainer/sft.py", line 92, in train
+    for batch in train_dataloader:
+                 ^^^^^^^^^^^^^^^^
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/.venv/lib/python3.13/site-packages/torch/utils/data/dataloader.py", line 741, in __next__
+    data = self._next_data()
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/.venv/lib/python3.13/site-packages/torch/utils/data/dataloader.py", line 1548, in _next_data
+    return self._process_data(data, worker_id)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/.venv/lib/python3.13/site-packages/torch/utils/data/dataloader.py", line 1586, in _process_data
+    data.reraise()
+    ~~~~~~~~~~~~^^
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/.venv/lib/python3.13/site-packages/torch/_utils.py", line 775, in reraise
+    raise exception
+IndexError: Caught IndexError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/.venv/lib/python3.13/site-packages/torch/utils/data/_utils/worker.py", line 358, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/.venv/lib/python3.13/site-packages/torch/utils/data/_utils/fetch.py", line 57, in fetch
+    return self.collate_fn(data)
+           ~~~~~~~~~~~~~~~^^^^^^
+  File "/Users/ianchen/Downloads/CS224r Default Project/default_proj/sft_trainer/sft_dataset.py", line 93, in collate_fn
+    input_ids = torch.cat([prompt_input_ids, response_input_ids], dim=1)
+IndexError: Dimension out of range (expected to be in range of [-1, 0], but got 1)

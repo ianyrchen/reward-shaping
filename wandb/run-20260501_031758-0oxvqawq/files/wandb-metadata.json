@@ -1,0 +1,44 @@
+{
+  "os":  "macOS-14.4.1-arm64-arm-64bit-Mach-O",
+  "python":  "CPython 3.13.12",
+  "startedAt":  "2026-05-01T10:17:58.551111Z",
+  "args":  [
+    "--model_name",
+    "Qwen/Qwen2.5-0.5B",
+    "--batch_size",
+    "1",
+    "--num_epochs",
+    "1",
+    "--gradient_accumulation_steps",
+    "1"
+  ],
+  "program":  "/Users/ianchen/Downloads/CS224r Default Project/default_proj/sft_trainer/sft.py",
+  "codePath":  "sft_trainer/sft.py",
+  "codePathLocal":  "sft_trainer/sft.py",
+  "email":  "ianyc2004@gmail.com",
+  "root":  "/Users/ianchen/Downloads/CS224r Default Project/default_proj",
+  "host":  "DNa1d04e7.SUNet",
+  "executable":  "/Users/ianchen/Downloads/CS224r Default Project/default_proj/.venv/bin/python",
+  "cpu_count":  10,
+  "cpu_count_logical":  10,
+  "disk":  {
+    "/":  {
+      "total":  "494384795648",
+      "used":  "357141684224"
+    }
+  },
+  "memory":  {
+    "total":  "17179869184"
+  },
+  "apple":  {
+    "name":  "Apple M2 Pro",
+    "ecpuCores":  4,
+    "pcpuCores":  6,
+    "gpuCores":  16,
+    "memoryGb":  16,
+    "swapTotalBytes":  "8589934592",
+    "ramTotalBytes":  "17179869184",
+    "macModel":  "Mac14,9"
+  },
+  "writerId":  "ve6edsj5ubyd71r94awwirfoxu5yq7cf"
+}

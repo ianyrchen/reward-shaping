@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+default_project.egg-info/PKG-INFO
+default_project.egg-info/SOURCES.txt
+default_project.egg-info/dependency_links.txt
+default_project.egg-info/requires.txt
+default_project.egg-info/top_level.txt
+evaluation/countdown.py
+evaluation/countdown_eval.py

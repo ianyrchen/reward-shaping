@@ -1,0 +1,99 @@
+_wandb:
+    value:
+        cli_version: 0.26.1
+        e:
+            ve6edsj5ubyd71r94awwirfoxu5yq7cf:
+                apple:
+                    ecpuCores: 4
+                    gpuCores: 16
+                    macModel: Mac14,9
+                    memoryGb: 16
+                    name: Apple M2 Pro
+                    pcpuCores: 6
+                    ramTotalBytes: "17179869184"
+                    swapTotalBytes: "8589934592"
+                args:
+                    - --model_name
+                    - Qwen/Qwen2.5-0.5B
+                    - --batch_size
+                    - "1"
+                    - --num_epochs
+                    - "1"
+                    - --gradient_accumulation_steps
+                    - "1"
+                codePath: sft_trainer/sft.py
+                codePathLocal: sft_trainer/sft.py
+                cpu_count: 10
+                cpu_count_logical: 10
+                disk:
+                    /:
+                        total: "494384795648"
+                        used: "357141684224"
+                email: ianyc2004@gmail.com
+                executable: /Users/ianchen/Downloads/CS224r Default Project/default_proj/.venv/bin/python
+                host: DNa1d04e7.SUNet
+                memory:
+                    total: "17179869184"
+                os: macOS-14.4.1-arm64-arm-64bit-Mach-O
+                program: /Users/ianchen/Downloads/CS224r Default Project/default_proj/sft_trainer/sft.py
+                python: CPython 3.13.12
+                root: /Users/ianchen/Downloads/CS224r Default Project/default_proj
+                startedAt: "2026-05-01T10:17:58.551111Z"
+                writerId: ve6edsj5ubyd71r94awwirfoxu5yq7cf
+        m: []
+        python_version: 3.13.12
+        t:
+            "1":
+                - 1
+                - 11
+                - 49
+                - 51
+                - 71
+            "2":
+                - 1
+                - 11
+                - 41
+                - 49
+                - 51
+                - 71
+            "3":
+                - 13
+            "4": 3.13.12
+            "5": 0.26.1
+            "6": 5.6.2
+            "12": 0.26.1
+            "13": darwin-arm64
+batch_size:
+    value: 1
+dataset_name:
+    value: Asap7772/cog_behav_all_strategies
+device:
+    value: cuda
+gradient_accumulation_steps:
+    value: 1
+gradient_checkpointing:
+    value: 1
+gradient_clipping:
+    value: 1
+learning_rate:
+    value: 5e-06
+max_prompt_length:
+    value: 512
+max_response_length:
+    value: 1024
+model_name:
+    value: Qwen/Qwen2.5-0.5B
+num_epochs:
+    value: 1
+output_dir:
+    value: sft_model
+save_model:
+    value: 1
+wandb_name:
+    value: test
+wandb_project:
+    value: sft_default_project
+warmup_ratio:
+    value: 0.05
+weight_decay:
+    value: 0.01
